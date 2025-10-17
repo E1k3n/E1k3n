@@ -1,7 +1,7 @@
 # Hi there 👋
 ### Welcome to my GitHub page!
 #### whoami
-I am a Digital Infrastructure and Cybersecurity student at NTNU with an interest for cybersecurity and work part-time as a security analyst in a cybersecurity firm.
+I am a Information Security master's student at NTNU with an interest for cybersecurity and work part-time as a security analyst in a cybersecurity firm.
 In my spare time I enjoy participating in CTF's, working out and fiddling with stuff I get a hangup on.  
 
 - 🔭 I have a bachelor's degree in Digital Infrastructure and Cybersecurity. My bachelor's thesis explored the use of generative AI in offensive testing of security software.
