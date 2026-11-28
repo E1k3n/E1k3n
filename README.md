@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:2b0a12,100:c1121f&height=210&section=header&text=E1k3n&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Information%20Security%20%C2%B7%20Offensive%20Security%20%C2%B7%20Homelab&descSize=16&descAlignY=56&descColor=c9ccd4)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E63946&center=true&vCenter=true&width=720&height=40&lines=InfoSec+MSc+student+%40+NTNU;Incoming+Security+Consultant+%28pentesting%29;CTF+player+%C2%B7+homelabber)](https://github.com/E1k3n)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E63946&center=true&vCenter=true&width=720&height=40&lines=InfoSec+MSc+student+%40+NTNU;Incoming+Security+Consultant;CTF+player+%C2%B7+homelabber)](https://github.com/E1k3n)
 
 <a href="https://www.linkedin.com/in/aseiken/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2b0a12&color=c1121f" /></a>
 <a href="https://blog.eiken.io"><img src="https://img.shields.io/badge/Blog-0d1117?style=for-the-badge&logo=hashnode&logoColor=white&labelColor=2b0a12&color=c1121f" /></a>
